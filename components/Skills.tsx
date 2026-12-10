@@ -16,11 +16,11 @@ const skillCategories = [
     ],
   },
   {
-    label: "Systems & Quality",
+    label: "Engineering Practice",
     color: "#7c3aed",
     skills: [
-      { name: "Platform Validation & Testing", level: 85 },
-      { name: "Data Integrity Management", level: 84 },
+      { name: "Problem Solving & Debugging", level: 92 },
+      { name: "Testing & Release", level: 85 },
       { name: "Cross-functional Collaboration", level: 90 },
       { name: "Documentation & Training", level: 86 },
       { name: "Continuous Improvement", level: 82 },

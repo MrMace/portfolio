@@ -47,6 +47,12 @@ const certifications = [
     issued: "Jan 2017",
     color: "#7c3aed",
   },
+  {
+    name: "EPA Section 609 Certification",
+    issuer: "U.S. EPA",
+    issued: "",
+    color: "#10b981",
+  },
 ];
 
 const honors = [

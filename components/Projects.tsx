@@ -9,7 +9,7 @@ type Project = {
   title: string;
   description: string;
   tech: string[];
-  github: string;
+  github?: string;
   live?: string;
   icon: typeof Network;
   color: string;
@@ -23,7 +23,6 @@ const projects: Project[] = [
     description:
       "Client site for an Indianapolis gym. The owner edits content, pricing, and the class schedule from a password-protected admin panel, and contact form messages are saved and emailed.",
     tech: ["Next.js 16", "TypeScript", "Tailwind", "Supabase", "Resend", "Vercel"],
-    github: "https://github.com/MrMace/CCMAF-SITE",
     live: "https://ccmaf-site.vercel.app",
     icon: Dumbbell,
     color: "#06b6d4",
@@ -178,6 +177,7 @@ function ProjectCard({
               <Globe size={14} />
             </a>
           )}
+          {project.github && (
           <a
             href={project.github}
             aria-label={`${project.title} on GitHub`}
@@ -200,6 +200,7 @@ function ProjectCard({
           >
             <FaGithub size={14} />
           </a>
+          )}
         </div>
       </div>
 

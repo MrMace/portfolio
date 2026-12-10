@@ -57,7 +57,7 @@ export default function Resume() {
               Matthew Mace
             </h1>
             <p className="text-base mt-0.5 font-medium" style={{ color: "#0891b2" }}>
-              Software Engineer · Full-Stack Web
+              Software Engineer
             </p>
             <div className="flex flex-wrap gap-4 mt-2 text-sm" style={{ color: "#475569" }}>
               <span className="flex items-center gap-1">
@@ -82,9 +82,9 @@ export default function Resume() {
           {/* Summary */}
           <Section title="Summary">
             <p className="text-sm leading-relaxed" style={{ color: "#374151" }}>
-              Software engineer with 8+ years on a SaaS platform serving millions of users. Full-stack across
-              PHP, JavaScript/TypeScript, Python, and SQL. Early adopter of AI, sharpening AI and prompt engineering
-              skills daily with Claude Code and Cursor. M.S. Software Development (4.0 GPA).
+              Software engineer with 8+ years building and supporting a SaaS platform used by millions. Full-stack
+              experience from front-end UI to databases, API integrations, and production support. Early adopter
+              of AI, sharpening AI and prompt engineering skills daily. M.S. Software Development (4.0 GPA).
             </p>
           </Section>
 
@@ -110,6 +110,7 @@ export default function Resume() {
               bullets={[
                 "Design and build websites, web apps, and custom CMS solutions for clients.",
                 "Own the full project lifecycle: requirements, scope, budget, and delivery.",
+                "Recent work in Next.js, TypeScript, and Supabase, deployed on Vercel.",
               ]}
             />
             <Job
@@ -117,8 +118,7 @@ export default function Resume() {
               company="Indiana State Police"
               period="May 2016 – Aug 2016"
               bullets={[
-                "Assisted with criminal investigations by gathering and analyzing evidence, conducting interviews, and preparing detailed reports.",
-                "Supported administrative tasks including data entry, record-keeping, and document organization.",
+                "Analyzed case information and wrote detailed reports; handled data entry and records management.",
               ]}
             />
             <Job
@@ -126,30 +126,7 @@ export default function Resume() {
               company="DISH Network"
               period="Oct 2014 – May 2016"
               bullets={[
-                "Installed, aligned, and calibrated satellite dishes, antennas, and receivers at residential and commercial locations.",
-                "Diagnosed and resolved technical issues including signal interference and equipment malfunctions; provided customer guidance on system use and troubleshooting.",
-              ]}
-            />
-          </Section>
-
-          {/* Projects */}
-          <Section title="Projects">
-            <Project
-              name="Circle City Martial Arts & Fitness"
-              href="https://ccmaf-site.vercel.app"
-              link="ccmaf-site.vercel.app"
-              bullets={[
-                "Client site for an Indianapolis gym: Next.js 16, TypeScript, Tailwind, and Supabase on Vercel.",
-                "Admin panel lets the owner edit content and the class schedule and read contact messages, no developer needed.",
-              ]}
-            />
-            <Project
-              name="Simple LIMS"
-              href="https://github.com/MrMace/Simple_LIMS"
-              link="github.com/MrMace/Simple_LIMS"
-              bullets={[
-                "Full-stack lab information system with e-signatures, audit trails, approval workflows, and Z-score anomaly detection.",
-                "Python, FastAPI, PostgreSQL, React, TypeScript, and Docker, with role-based access.",
+                "Installed and troubleshot satellite and communications equipment on site, resolving signal and hardware issues directly with customers.",
               ]}
             />
           </Section>
@@ -157,13 +134,13 @@ export default function Resume() {
           {/* Skills */}
           <Section title="Skills">
             <div className="grid grid-cols-2 gap-x-8 gap-y-0.5 text-sm" style={{ color: "#374151" }}>
-              <SkillRow label="AI" value="Claude Code, Cursor, Claude API, Prompt Engineering" />
               <SkillRow label="Languages" value="PHP, JavaScript, TypeScript, Python, SQL, HTML/CSS" />
               <SkillRow label="Frameworks" value="Next.js, React, FastAPI, Tailwind CSS" />
-              <SkillRow label="Platform" value="CMS Architecture, SaaS, REST APIs, Stripe API" />
-              <SkillRow label="Database" value="MariaDB, MySQL, PostgreSQL, Supabase" />
+              <SkillRow label="Databases" value="MySQL, MariaDB, PostgreSQL, Supabase" />
+              <SkillRow label="Platform" value="SaaS, CMS, REST APIs, Payment Integrations" />
+              <SkillRow label="AI" value="Claude Code, Cursor, LLM APIs, Prompt Engineering" />
               <SkillRow label="Tools" value="Git, Docker, Vercel, PhpStorm" />
-              <SkillRow label="Quality" value="Testing & Release, Data Integrity, Root Cause Analysis" />
+              <SkillRow label="Practices" value="Problem Solving, Debugging, Code Review, Testing & Release, Documentation" />
             </div>
           </Section>
 
@@ -194,6 +171,7 @@ export default function Resume() {
               <ul className="text-sm space-y-1" style={{ color: "#374151" }}>
                 <li>AI Essentials, Google <span style={{ color: "#6b7280" }}>(Nov 2025)</span></li>
                 <li>CompTIA Project+ <span style={{ color: "#6b7280" }}>(Jan 2017)</span></li>
+                <li>EPA Section 609 Certification</li>
               </ul>
             </Section>
             <Section title="Honors & Awards">
@@ -240,30 +218,6 @@ function Job({ title, company, period, bullets }: {
           <span className="text-sm" style={{ color: "#0891b2" }}> · {company}</span>
         </div>
         <span className="text-xs font-mono" style={{ color: "#6b7280" }}>{period}</span>
-      </div>
-      <ul className="space-y-0.5">
-        {bullets.map((b, i) => (
-          <li key={i} className="flex items-start gap-2 text-sm" style={{ color: "#374151" }}>
-            <span className="mt-1.5 w-1 h-1 rounded-full flex-shrink-0" style={{ background: "#0891b2" }} />
-            {b}
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-}
-
-function Project({ name, href, link, bullets }: {
-  name: string;
-  href: string;
-  link: string;
-  bullets: string[];
-}) {
-  return (
-    <div className="mb-2 text-sm">
-      <div className="flex items-start justify-between flex-wrap gap-1 mb-1">
-        <span className="font-semibold" style={{ color: "#0f172a" }}>{name}</span>
-        <a href={href} className="text-xs font-mono" style={{ color: "#0891b2" }}>{link}</a>
       </div>
       <ul className="space-y-0.5">
         {bullets.map((b, i) => (
