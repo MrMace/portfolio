@@ -171,7 +171,7 @@ export default function Resume() {
               <ul className="text-sm space-y-1" style={{ color: "#374151" }}>
                 <li>AI Essentials, Google <span style={{ color: "#6b7280" }}>(Nov 2025)</span></li>
                 <li>CompTIA Project+ <span style={{ color: "#6b7280" }}>(Jan 2017)</span></li>
-                <li>EPA Section 609 Certification</li>
+                <li>EPA Section 609 Certification <span style={{ color: "#6b7280" }}>(Dec 2026)</span></li>
               </ul>
             </Section>
             <Section title="Honors & Awards">

@@ -50,7 +50,7 @@ const certifications = [
   {
     name: "EPA Section 609 Certification",
     issuer: "U.S. EPA",
-    issued: "",
+    issued: "Dec 2026",
     color: "#10b981",
   },
 ];
